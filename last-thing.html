@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Last Thing</title>
+  <link rel="stylesheet" href="style.css?v=zeher">
+  <script src="soundtrack.js?v=zeher-217" defer></script>
+  <script src="last-thing.js?v=zeher-217" defer></script>
+</head>
+<body class="ascii-page">
+  <main id="ascii-stage" class="ascii-stage" aria-label="ASCII video">
+    <div id="ascii-reel" class="ascii-reel">
+      <video id="ascii-source" class="ascii-source" data-src="last-thing.mp4" playsinline aria-hidden="true"></video>
+      <canvas id="ascii-intro" class="ascii-intro" aria-hidden="true" hidden></canvas>
+      <pre id="ascii-frame" class="ascii-frame" aria-hidden="true"></pre>
+    </div>
+  </main>
+  <footer class="ascii-controls">
+    <button id="ascii-skip" class="ascii-skip" type="button">Skip</button>
+    <aside class="soundtrack-player" data-volume="0.10" data-seekable-track aria-label="Music player"></aside>
+  </footer>
+</body>
+</html>
